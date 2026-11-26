@@ -531,7 +531,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2052291126501463812, guid: 2af1fa464b69e4c4cb1a408373c7d971, type: 3}
       propertyPath: m_Mass
-      value: 1
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 2052291126501463812, guid: 2af1fa464b69e4c4cb1a408373c7d971, type: 3}
       propertyPath: m_Constraints
@@ -539,11 +539,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6205364335492725324, guid: 2af1fa464b69e4c4cb1a408373c7d971, type: 3}
       propertyPath: jumpForce
-      value: 15
+      value: 700
       objectReference: {fileID: 0}
     - target: {fileID: 6205364335492725324, guid: 2af1fa464b69e4c4cb1a408373c7d971, type: 3}
       propertyPath: gravityModifier
-      value: 2
+      value: 1.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
