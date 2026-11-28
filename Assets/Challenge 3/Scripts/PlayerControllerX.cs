@@ -64,7 +64,6 @@ public class PlayerControllerX : MonoBehaviour
             playerAudio.PlayOneShot(moneySound, 1.0f);
             Destroy(other.gameObject);
         }
-        // Bonus: bounce off the ground with sound
         else if (other.gameObject.CompareTag("Ground") && !gameOver)
         {
             playerRb.AddForce(Vector3.up * bounceForce, ForceMode.Impulse);
